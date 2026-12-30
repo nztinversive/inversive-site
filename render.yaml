@@ -1,0 +1,14 @@
+previews:
+  generation: "off"
+services:
+  - type: web
+    runtime: static
+    name: inversive-site
+    branch: main
+    buildCommand: 'true'
+    staticPublishPath: ./
+    domains:
+      - inversive.com
+      - www.inversive.com
+    previews:
+      generation: "off"
